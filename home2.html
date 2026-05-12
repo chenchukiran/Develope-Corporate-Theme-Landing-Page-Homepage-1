@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LabCare - Alternative Layout</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="home2.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body class="home2-page">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-content">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="LabCare Logo" class="logo-img">
+                <span class="logo-text">LabCare</span>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <a href="login.html" class="btn-login">Login</a>
+                <button class="hamburger-menu" id="hamburgerMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu with Backdrop -->
+    <div class="mobile-menu-backdrop" id="mobileMenuBackdrop"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="close-menu" id="closeMenu">✕</button>
+        <ul class="mobile-menu-list">
+            <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+            <li><a href="services.html" class="mobile-nav-link">Services</a></li>
+            <li><a href="about.html" class="mobile-nav-link">About Us</a></li>
+            <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+            <li><a href="login.html" class="mobile-nav-link">Login</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section - Modern Corporate Style -->
+    <section class="hero-modern">
+        <div class="hero-background">
+            <div class="hero-gradient"></div>
+            <div class="hero-pattern"></div>
+        </div>
+        
+        <div class="container hero-container">
+            <div class="hero-content-alt">
+                <div class="hero-badge">🏥 Professional Laboratory Services</div>
+                <h1>Advanced Diagnostic Solutions for Modern Healthcare</h1>
+                <p>Cutting-edge laboratory technology combined with expert medical professionals to deliver superior diagnostic services</p>
+                
+                <div class="hero-buttons">
+                    <button class="btn-primary-large">Schedule Appointment</button>
+                    <button class="btn-secondary-large">Learn More</button>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Centers Nationwide</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="stat-number">2M+</span>
+                        <span class="stat-label">Happy Patients</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="stat-number">99.9%</span>
+                        <span class="stat-label">Accuracy Rate</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-box primary-accent">
+                    <div class="visual-icon">🔬</div>
+                </div>
+                <div class="visual-box secondary-accent">
+                    <div class="visual-icon">🩺</div>
+                </div>
+                <div class="visual-box tertiary-accent">
+                    <div class="visual-icon">📊</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid - Modern Layout -->
+    <section class="services-modern">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Core Services</h2>
+                <p>Comprehensive laboratory solutions tailored to your healthcare needs</p>
+            </div>
+
+            <div class="services-grid-modern">
+                <div class="service-card-modern">
+                    <div class="service-number">01</div>
+                    <div class="service-icon-modern">🩸</div>
+                    <h3>Blood & Pathology</h3>
+                    <p>Complete blood analysis, metabolic panels, and specialized pathology testing with rapid turnaround times</p>
+                    <div class="service-meta">
+                        <span class="service-type">Laboratory</span>
+                        <span class="service-time">24-48 hrs</span>
+                    </div>
+                </div>
+
+                <div class="service-card-modern">
+                    <div class="service-number">02</div>
+                    <div class="service-icon-modern">🖥️</div>
+                    <h3>Imaging Services</h3>
+                    <p>Advanced diagnostic imaging including ultrasound, X-ray, and CT scans with expert radiologist reports</p>
+                    <div class="service-meta">
+                        <span class="service-type">Diagnostic</span>
+                        <span class="service-time">24 hrs</span>
+                    </div>
+                </div>
+
+                <div class="service-card-modern">
+                    <div class="service-number">03</div>
+                    <div class="service-icon-modern">❤️</div>
+                    <h3>Cardiac Testing</h3>
+                    <p>Comprehensive cardiac assessment including ECG, stress tests, and cardiac biomarker analysis</p>
+                    <div class="service-meta">
+                        <span class="service-type">Specialized</span>
+                        <span class="service-time">24 hrs</span>
+                    </div>
+                </div>
+
+                <div class="service-card-modern">
+                    <div class="service-number">04</div>
+                    <div class="service-icon-modern">💉</div>
+                    <h3>Vaccination Programs</h3>
+                    <p>Complete immunization services including routine and travel vaccines with professional administration</p>
+                    <div class="service-meta">
+                        <span class="service-type">Preventive</span>
+                        <span class="service-time">Available</span>
+                    </div>
+                </div>
+
+                <div class="service-card-modern">
+                    <div class="service-number">05</div>
+                    <div class="service-icon-modern">🧬</div>
+                    <h3>Genetic Testing</h3>
+                    <p>Advanced genetic screening and hereditary disease risk assessment using latest technology</p>
+                    <div class="service-meta">
+                        <span class="service-type">Advanced</span>
+                        <span class="service-time">5-7 days</span>
+                    </div>
+                </div>
+
+                <div class="service-card-modern">
+                    <div class="service-number">06</div>
+                    <div class="service-icon-modern">👨‍⚕️</div>
+                    <h3>Expert Consultation</h3>
+                    <p>Professional medical consultations with experienced healthcare experts available 24/7</p>
+                    <div class="service-meta">
+                        <span class="service-type">Consultation</span>
+                        <span class="service-time">24/7</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Process</h2>
+                <p>Simple, transparent, and efficient service delivery</p>
+            </div>
+
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3>Book Appointment</h3>
+                    <p>Schedule your test through our website, app, or by calling our support team</p>
+                </div>
+                <div class="process-connector"></div>
+                
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3>Sample Collection</h3>
+                    <p>Visit our center or we collect samples from your home at your convenience</p>
+                </div>
+                <div class="process-connector"></div>
+                
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3>Lab Testing</h3>
+                    <p>Our expert technicians conduct comprehensive testing with quality assurance</p>
+                </div>
+                <div class="process-connector"></div>
+                
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h3>Report & Consultation</h3>
+                    <p>Receive detailed reports and optional expert consultation for better understanding</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card-large">
+                    <div class="stat-icon">🏆</div>
+                    <div class="stat-value">16+</div>
+                    <div class="stat-title">Years of Excellence</div>
+                </div>
+                <div class="stat-card-large">
+                    <div class="stat-icon">🌍</div>
+                    <div class="stat-value">50+</div>
+                    <div class="stat-title">Locations</div>
+                </div>
+                <div class="stat-card-large">
+                    <div class="stat-icon">👥</div>
+                    <div class="stat-value">2M+</div>
+                    <div class="stat-title">Patients Served</div>
+                </div>
+                <div class="stat-card-large">
+                    <div class="stat-icon">⚡</div>
+                    <div class="stat-value">500+</div>
+                    <div class="stat-title">Tests Available</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section class="comparison-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why LabCare Stands Out</h2>
+                <p>Comparison with traditional laboratory services</p>
+            </div>
+
+            <div class="comparison-table">
+                <div class="comparison-row header">
+                    <div class="comparison-col feature">Feature</div>
+                    <div class="comparison-col ours">LabCare</div>
+                    <div class="comparison-col others">Traditional Labs</div>
+                </div>
+
+                <div class="comparison-row">
+                    <div class="comparison-col feature">Turnaround Time</div>
+                    <div class="comparison-col ours">⚡ 24-48 hrs</div>
+                    <div class="comparison-col others">3-5 days</div>
+                </div>
+
+                <div class="comparison-row">
+                    <div class="comparison-col feature">Accuracy Rate</div>
+                    <div class="comparison-col ours">✓ 99.9%</div>
+                    <div class="comparison-col others">98%</div>
+                </div>
+
+                <div class="comparison-row">
+                    <div class="comparison-col feature">Home Collection</div>
+                    <div class="comparison-col ours">✓ Available</div>
+                    <div class="comparison-col others">Not Available</div>
+                </div>
+
+                <div class="comparison-row">
+                    <div class="comparison-col feature">Expert Consultation</div>
+                    <div class="comparison-col ours">✓ 24/7</div>
+                    <div class="comparison-col others">Limited</div>
+                </div>
+
+                <div class="comparison-row">
+                    <div class="comparison-col feature">Online Reports</div>
+                    <div class="comparison-col ours">✓ Instant</div>
+                    <div class="comparison-col others">Manual Delivery</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Experience Premium Laboratory Services?</h2>
+                <p>Book your appointment today and get your health checked by experts</p>
+                <div class="cta-buttons">
+                    <button class="btn-primary-large">Book Now</button>
+                    <a href="index.html" class="btn-secondary-large">Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scroll Navigation Buttons -->
+    <div class="scroll-navigation">
+        <button class="scroll-btn scroll-up" id="scrollUpBtn" title="Scroll Up">
+            <span class="arrow-icon">↑</span>
+        </button>
+        <button class="scroll-btn scroll-down" id="scrollDownBtn" title="Scroll Down">
+            <span class="arrow-icon">↓</span>
+        </button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <a href="index.html" class="footer-logo-link">
+                        <div class="footer-logo">
+                            <img src="logo.png" alt="LabCare Logo" class="footer-logo-img">
+                            <h4>LabCare</h4>
+                        </div>
+                    </a>
+                    <p>Delivering excellence in laboratory diagnostics with innovation and integrity.</p>
+                    <div class="social-icons">
+                        <a href="#">f</a>
+                        <a href="#">𝕏</a>
+                        <a href="#">in</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="home2.html">Home 2</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Blood Analysis</a></li>
+                        <li><a href="#">Imaging</a></li>
+                        <li><a href="#">Cardiac Testing</a></li>
+                        <li><a href="#">Genetic Testing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Disclaimer</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LabCare Laboratory. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

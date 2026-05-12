@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>LabCare Login</title>
+
+    <!-- GOOGLE FONT -->
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            min-height:100vh;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            padding:20px;
+
+            background:
+            linear-gradient(rgba(0,0,0,0.7),
+            rgba(0,0,0,0.8)),
+            url('https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=1400&auto=format&fit=crop');
+
+            background-size:cover;
+            background-position:center;
+        }
+
+        /* LOGIN CONTAINER */
+
+        .login-container{
+            width:100%;
+            max-width:430px;
+
+            background:rgba(255,255,255,0.12);
+
+            backdrop-filter:blur(14px);
+
+            border:1px solid rgba(255,255,255,0.15);
+
+            border-radius:28px;
+
+            padding:40px 35px;
+
+            box-shadow:0 15px 40px rgba(0,0,0,0.4);
+
+            color:#fff;
+        }
+
+        /* LOGO */
+
+        .logo{
+            text-align:center;
+            margin-bottom:30px;
+        }
+
+        .logo-circle{
+            width:90px;
+            height:90px;
+
+            margin:auto auto 18px;
+
+            border-radius:50%;
+
+            display:flex;
+            align-items:center;
+            justify-content:center;
+
+            font-size:2.2rem;
+
+            background:linear-gradient(135deg,#facc15,#eab308);
+
+            color:#111827;
+
+            box-shadow:0 10px 30px rgba(250,204,21,0.5);
+        }
+
+        .logo h2{
+            font-size:2rem;
+            font-weight:700;
+            margin-bottom:8px;
+        }
+
+        .logo p{
+            color:#e5e7eb;
+            font-size:0.95rem;
+        }
+
+        /* FORM */
+
+        .input-box{
+            position:relative;
+            margin-bottom:22px;
+        }
+
+        .input-box i{
+            position:absolute;
+            left:18px;
+            top:50%;
+            transform:translateY(-50%);
+            color:#facc15;
+        }
+
+        .input-box input{
+            width:100%;
+            height:58px;
+
+            border:none;
+            outline:none;
+
+            border-radius:15px;
+
+            padding:0 52px 0 50px;
+
+            font-size:1rem;
+
+            color:#fff;
+
+            background:rgba(255,255,255,0.12);
+
+            border:1px solid rgba(255,255,255,0.18);
+
+            transition:0.3s;
+        }
+
+        .input-box input::placeholder{
+            color:#e5e7eb;
+        }
+
+        .input-box input:focus{
+            border-color:#facc15;
+
+            background:rgba(255,255,255,0.18);
+
+            box-shadow:0 0 0 4px rgba(250,204,21,0.2);
+        }
+
+        /* PASSWORD TOGGLE */
+
+        .toggle-password{
+            position:absolute;
+
+            right:18px;
+
+            top:50%;
+
+            transform:translateY(-50%);
+
+            cursor:pointer;
+
+            color:#facc15;
+
+            font-size:1rem;
+        }
+
+        /* OPTIONS */
+
+        .options{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+
+            margin-bottom:25px;
+
+            font-size:0.92rem;
+
+            flex-wrap:wrap;
+
+            gap:10px;
+        }
+
+        .options label{
+            display:flex;
+            align-items:center;
+            gap:8px;
+        }
+
+        .options input[type="checkbox"]{
+            accent-color:#facc15;
+        }
+
+        .forgot-password{
+            color:#facc15;
+            text-decoration:none;
+            font-weight:500;
+        }
+
+        /* LOGIN BUTTON */
+
+        .login-btn{
+            width:100%;
+            height:58px;
+
+            border:none;
+
+            border-radius:15px;
+
+            background:linear-gradient(135deg,#facc15,#eab308);
+
+            color:#111827;
+
+            font-size:1rem;
+
+            font-weight:700;
+
+            cursor:pointer;
+
+            transition:0.3s;
+
+            box-shadow:0 10px 25px rgba(250,204,21,0.4);
+        }
+
+        .login-btn:hover{
+            transform:translateY(-3px);
+
+            box-shadow:0 15px 35px rgba(250,204,21,0.5);
+        }
+
+        /* ERROR MESSAGE */
+
+        .error-message{
+            display:none;
+
+            margin-bottom:18px;
+
+            font-size:0.9rem;
+
+            color:#ff6b6b;
+
+            text-align:center;
+        }
+
+        /* DIVIDER */
+
+        .divider{
+            text-align:center;
+
+            margin:28px 0;
+
+            position:relative;
+        }
+
+        .divider::before{
+            content:'';
+
+            position:absolute;
+
+            top:50%;
+
+            left:0;
+
+            width:100%;
+
+            height:1px;
+
+            background:rgba(255,255,255,0.2);
+        }
+
+        .divider span{
+            position:relative;
+
+            padding:0 15px;
+
+            color:#e5e7eb;
+
+            font-size:0.9rem;
+
+            background:transparent;
+        }
+
+        /* SOCIAL LOGIN */
+
+        .social-login{
+            display:flex;
+            gap:15px;
+        }
+
+        .social-btn{
+            flex:1;
+
+            height:54px;
+
+            border-radius:14px;
+
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            gap:10px;
+
+            text-decoration:none;
+
+            color:#fff;
+
+            background:rgba(255,255,255,0.12);
+
+            border:1px solid rgba(255,255,255,0.2);
+
+            transition:0.3s;
+        }
+
+        .social-btn:hover{
+            background:rgba(255,255,255,0.2);
+
+            border-color:#facc15;
+
+            transform:translateY(-2px);
+        }
+
+        .social-btn i{
+            color:#facc15;
+        }
+
+        /* SIGNUP */
+
+        .signup{
+            text-align:center;
+
+            margin-top:28px;
+
+            color:#e5e7eb;
+
+            font-size:0.95rem;
+        }
+
+        .signup a{
+            color:#facc15;
+
+            text-decoration:none;
+
+            font-weight:700;
+        }
+
+        /* BACK */
+
+        .back-home{
+            display:inline-flex;
+
+            align-items:center;
+
+            gap:8px;
+
+            margin-top:25px;
+
+            color:#fff;
+
+            text-decoration:none;
+
+            font-size:0.92rem;
+        }
+
+        .back-home i{
+            color:#facc15;
+        }
+
+        /* MOBILE */
+
+        @media(max-width:500px){
+
+            .login-container{
+                padding:30px 22px;
+            }
+
+            .social-login{
+                flex-direction:column;
+            }
+
+            .logo h2{
+                font-size:1.7rem;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <!-- LOGO -->
+
+        <div class="logo">
+
+            <div class="logo-circle">
+
+                <i class="fa-solid fa-flask-vial"></i>
+
+            </div>
+
+            <h2>STACKLY</h2>
+
+            <p>
+                Secure access to your laboratory dashboard
+            </p>
+
+        </div>
+
+        <!-- FORM -->
+
+        <form id="loginForm">
+
+            <!-- ERROR -->
+
+            <div class="error-message"
+                id="formError"></div>
+
+            <!-- EMAIL -->
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <input type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required>
+
+            </div>
+
+            <!-- PASSWORD -->
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <input type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    required>
+
+                <!-- EYE -->
+
+                <span class="toggle-password"
+                    id="togglePassword">
+
+                    <i class="fa-solid fa-eye"
+                        id="eyeIcon"></i>
+
+                </span>
+
+            </div>
+
+            <!-- OPTIONS -->
+
+            <div class="options">
+
+                <label>
+
+                    <input type="checkbox">
+
+                    Remember me
+
+                </label>
+
+                <a href="404.html"
+                    class="forgot-password">
+
+                    Forgot Password?
+
+                </a>
+
+            </div>
+
+            <!-- BUTTON -->
+
+            <button type="submit"
+                class="login-btn">
+
+                <i class="fa-solid fa-right-to-bracket"></i>
+
+                Login
+
+            </button>
+
+        </form>
+
+        <!-- DIVIDER -->
+
+        <div class="divider">
+
+            <span>
+                OR LOGIN WITH
+            </span>
+
+        </div>
+
+        <!-- SOCIAL -->
+
+        <div class="social-login">
+
+            <a href="404.html"
+                class="social-btn">
+
+                <i class="fa-brands fa-google"></i>
+
+                Google
+
+            </a>
+
+            <a href="404.html"
+                class="social-btn">
+
+                <i class="fa-brands fa-github"></i>
+
+                GitHub
+
+            </a>
+
+        </div>
+
+        <!-- SIGNUP -->
+
+        <p class="signup">
+
+            Don't have an account?
+
+            <a href="signup.html">
+
+                Sign Up
+
+            </a>
+
+        </p>
+
+        <!-- BACK -->
+
+        <a href="index.html"
+            class="back-home">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Back to Home
+
+        </a>
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        // ================= LOGIN FORM =================
+
+        document.addEventListener('DOMContentLoaded',function(){
+
+            initializeLogin();
+
+            initializePasswordToggle();
+
+        });
+
+        // ================= LOGIN =================
+
+        function initializeLogin(){
+
+            const loginForm =
+                document.getElementById('loginForm');
+
+            loginForm.addEventListener('submit',
+            function(e){
+
+                e.preventDefault();
+
+                clearError();
+
+                const email =
+                    document.getElementById('email')
+                    .value.trim();
+
+                const password =
+                    document.getElementById('password')
+                    .value;
+
+                // VALIDATION
+
+                if(email === ''){
+
+                    showError(
+                        'Email is required'
+                    );
+
+                    return;
+                }
+
+                if(!isValidEmail(email)){
+
+                    showError(
+                        'Please enter valid email'
+                    );
+
+                    return;
+                }
+
+                if(password === ''){
+
+                    showError(
+                        'Password is required'
+                    );
+
+                    return;
+                }
+
+                if(password.length < 6){
+
+                    showError(
+                        'Password must be 6 characters'
+                    );
+
+                    return;
+                }
+
+                // BUTTON LOADING
+
+                const btn =
+                    document.querySelector('.login-btn');
+
+                btn.innerHTML =
+                    '<i class="fa-solid fa-spinner fa-spin"></i> Logging in...';
+
+                btn.disabled = true;
+
+                // FAKE LOGIN
+
+                setTimeout(()=>{
+
+                    btn.innerHTML =
+                        '<i class="fa-solid fa-check"></i> Success';
+
+                    btn.style.background =
+                        'linear-gradient(135deg,#22c55e,#16a34a)';
+
+                    // REDIRECT
+
+                    setTimeout(()=>{
+
+                        window.location.href =
+                            'dashboard.html';
+
+                    },1000);
+
+                },2000);
+
+            });
+
+        }
+
+        // ================= PASSWORD TOGGLE =================
+
+        function initializePasswordToggle(){
+
+            const togglePassword =
+                document.getElementById('togglePassword');
+
+            const password =
+                document.getElementById('password');
+
+            const eyeIcon =
+                document.getElementById('eyeIcon');
+
+            togglePassword.addEventListener('click',
+            function(){
+
+                if(password.type === 'password'){
+
+                    password.type = 'text';
+
+                    eyeIcon.classList.remove('fa-eye');
+
+                    eyeIcon.classList.add('fa-eye-slash');
+
+                }
+
+                else{
+
+                    password.type = 'password';
+
+                    eyeIcon.classList.remove('fa-eye-slash');
+
+                    eyeIcon.classList.add('fa-eye');
+
+                }
+
+            });
+
+        }
+
+        // ================= EMAIL VALIDATION =================
+
+        function isValidEmail(email){
+
+            const regex =
+            /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            return regex.test(email);
+
+        }
+
+        // ================= SHOW ERROR =================
+
+        function showError(message){
+
+            const formError =
+                document.getElementById('formError');
+
+            formError.style.display = 'block';
+
+            formError.textContent = message;
+
+        }
+
+        // ================= CLEAR ERROR =================
+
+        function clearError(){
+
+            const formError =
+                document.getElementById('formError');
+
+            formError.style.display = 'none';
+
+            formError.textContent = '';
+
+        }
+
+    </script>
+
+</body>
+
+</html>

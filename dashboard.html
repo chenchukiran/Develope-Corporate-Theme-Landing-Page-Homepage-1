@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LabCare - Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="auth.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body class="dashboard-page">
+    <!-- Navigation Hidden -->
+    <!-- Navigation removed per requirements -->
+
+    <!-- Main Content -->
+    <div class="dashboard-container">
+        <!-- Header -->
+        <div class="dashboard-header">
+            <h1>Welcome, <span id="userDisplayName">User</span>! 👋</h1>
+            <p>Here's your lab testing dashboard and health insights</p>
+        </div>
+
+        <!-- Quick Stats -->
+        <div class="quick-stats">
+            <div class="stat-card">
+                <div class="stat-icon">📋</div>
+                <div class="stat-content">
+                    <h3 id="totalTests">12</h3>
+                    <p>Total Tests</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">✅</div>
+                <div class="stat-content">
+                    <h3 id="completedTests">8</h3>
+                    <p>Completed</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">⏳</div>
+                <div class="stat-content">
+                    <h3 id="pendingTests">3</h3>
+                    <p>Pending</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">❤️</div>
+                <div class="stat-content">
+                    <h3>Good</h3>
+                    <p>Health Status</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Charts Section -->
+        <div class="charts-section">
+            <div class="chart-card">
+                <h3>Test Results Trend</h3>
+                <canvas id="trendsChart"></canvas>
+            </div>
+            <div class="chart-card">
+                <h3>Test Categories</h3>
+                <canvas id="categoriesChart"></canvas>
+            </div>
+        </div>
+
+        <!-- Lab Services Cards -->
+        <div class="section-header">
+            <h2>Featured Lab Services</h2>
+            <p>Click on any service to view details and book a test</p>
+        </div>
+
+        <div class="lab-services-grid">
+            <div class="lab-card" data-service="blood-analysis">
+                <div class="lab-card-icon">🩸</div>
+                <h3>Blood Analysis</h3>
+                <p>Complete blood count, metabolic panel, and specialized pathology tests</p>
+                <div class="lab-card-footer">
+                    <span class="test-count">5+ tests</span>
+                    <button class="view-btn">View Details →</button>
+                </div>
+            </div>
+
+            <div class="lab-card" data-service="diagnostic-imaging">
+                <div class="lab-card-icon">🖥️</div>
+                <h3>Diagnostic Imaging</h3>
+                <p>Ultrasound, X-ray, and CT scan services with expert radiologists</p>
+                <div class="lab-card-footer">
+                    <span class="test-count">3+ tests</span>
+                    <button class="view-btn">View Details →</button>
+                </div>
+            </div>
+
+            <div class="lab-card" data-service="cardiac-testing">
+                <div class="lab-card-icon">❤️</div>
+                <h3>Cardiac Testing</h3>
+                <p>ECG, stress test, and comprehensive cardiac assessment</p>
+                <div class="lab-card-footer">
+                    <span class="test-count">4+ tests</span>
+                    <button class="view-btn">View Details →</button>
+                </div>
+            </div>
+
+            <div class="lab-card" data-service="advanced-diagnostics">
+                <div class="lab-card-icon">🔬</div>
+                <h3>Advanced Diagnostics</h3>
+                <p>State-of-the-art diagnostic testing with cutting-edge equipment</p>
+                <div class="lab-card-footer">
+                    <span class="test-count">8+ tests</span>
+                    <button class="view-btn">View Details →</button>
+                </div>
+            </div>
+
+            <div class="lab-card" data-service="vaccination-programs">
+                <div class="lab-card-icon">💉</div>
+                <h3>Vaccination Programs</h3>
+                <p>Complete immunization services with professional administration</p>
+                <div class="lab-card-footer">
+                    <span class="test-count">6+ vaccines</span>
+                    <button class="view-btn">View Details →</button>
+                </div>
+            </div>
+
+            <div class="lab-card" data-service="expert-consultation">
+                <div class="lab-card-icon">👨‍⚕️</div>
+                <h3>Expert Consultation</h3>
+                <p>Professional medical consultations with experienced healthcare experts</p>
+                <div class="lab-card-footer">
+                    <span class="test-count">24/7 available</span>
+                    <button class="view-btn">View Details →</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Patient Data Table -->
+        <div class="section-header">
+            <h2>Your Recent Tests</h2>
+            <p>View your test history and results</p>
+        </div>
+
+        <div class="table-container">
+            <table class="patient-table">
+                <thead>
+                    <tr>
+                        <th>Test Name</th>
+                        <th>Category</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                        <th>Results</th>
+                    </tr>
+                </thead>
+                <tbody id="patientTableBody">
+                    <!-- Populated by JavaScript -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-auth.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js"></script>
+    <script src="auth.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>

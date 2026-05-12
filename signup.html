@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LabCare - Create Account</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body class="login-page">
+    <div class="login-container">
+        <div class="login-card">
+            <div class="login-header">
+                <a href="index.html" class="logo">
+                    <img src="logo.png" alt="LabCare Logo" class="logo-img-login">
+                    <span class="logo-text">LabCare</span>
+                </a>
+                <h1>Create Account</h1>
+                <p>Join LabCare for better health management</p>
+            </div>
+
+            <form class="login-form" id="signupForm">
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input 
+                        type="text" 
+                        id="fullName" 
+                        name="fullName" 
+                        placeholder="John Doe" 
+                        required
+                    >
+                    <span class="error-message" id="nameError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="signupEmail">Email Address</label>
+                    <input 
+                        type="email" 
+                        id="signupEmail" 
+                        name="signupEmail" 
+                        placeholder="you@example.com" 
+                        required
+                    >
+                    <span class="error-message" id="signupEmailError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="signupPassword">Password</label>
+                    <input 
+                        type="password" 
+                        id="signupPassword" 
+                        name="signupPassword" 
+                        placeholder="Create a strong password" 
+                        required
+                    >
+                    <span class="error-message" id="signupPasswordError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input 
+                        type="password" 
+                        id="confirmPassword" 
+                        name="confirmPassword" 
+                        placeholder="Confirm your password" 
+                        required
+                    >
+                    <span class="error-message" id="confirmPasswordError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label class="terms-checkbox">
+                        <input type="checkbox" id="agreeTerms" required>
+                        <span>I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></span>
+                    </label>
+                    <span class="error-message" id="termsError"></span>
+                </div>
+
+                <button type="submit" class="btn-login-submit">Create Account</button>
+                <span class="error-message" id="signupFormError"></span>
+            </form>
+
+            <div class="login-divider">
+                <span>or sign up with</span>
+            </div>
+
+            <div class="social-login">
+                <a href="404.html" class="social-btn google">
+                    <span>Google</span>
+                </a>
+                <a href="404.html" class="social-btn github">
+                    <span>GitHub</span>
+                </a>
+            </div>
+
+            <div class="login-footer">
+                <p>Already have an account? <a href="login.html">Sign in</a></p>
+            </div>
+        </div>
+
+        <div class="login-side">
+            <div class="side-content">
+                <h2>Why Join LabCare?</h2>
+                <ul class="features-list">
+                    <li>✓ Easy health management</li>
+                    <li>✓ Instant test booking</li>
+                    <li>✓ Secure records storage</li>
+                    <li>✓ Expert support 24/7</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-auth.js"></script>
+    <script src="auth.js"></script>
+    <script src="signup.js"></script>
+</body>
+</html>

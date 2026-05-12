@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - LabCare</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-content">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="LabCare Logo" class="logo-img">
+                <span class="logo-text"></span>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <a href="login.html" class="btn-login">Login</a>
+                <button class="hamburger-menu" id="hamburgerMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu with Backdrop -->
+    <div class="mobile-menu-backdrop" id="mobileMenuBackdrop"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="close-menu" id="closeMenu">✕</button>
+        <ul class="mobile-menu-list">
+            <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+            <li><a href="services.html" class="mobile-nav-link">Services</a></li>
+            <li><a href="about.html" class="mobile-nav-link">About Us</a></li>
+            <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+            <li><a href="login.html" class="mobile-nav-link">Login</a></li>
+        </ul>
+    </div>
+
+    <!-- Page Header -->
+    
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p>Comprehensive range of laboratory and diagnostic services</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🔬</div>
+                    <h3>Advanced Diagnostics</h3>
+                    <p>State-of-the-art diagnostic testing with cutting-edge equipment and expert analysis</p>
+                    <div class="service-list">
+                        <small>✓ Molecular Testing</small>
+                        <small>✓ Genetic Screening</small>
+                        <small>✓ Pathology Analysis</small>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🩸</div>
+                    <h3>Blood Analysis</h3>
+                    <p>Comprehensive blood tests including CBC, metabolic panel, and specialized pathology</p>
+                    <div class="service-list">
+                        <small>✓ Complete Blood Count</small>
+                        <small>✓ Metabolic Panel</small>
+                        <small>✓ Lipid Profile</small>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🖥️</div>
+                    <h3>Imaging Services</h3>
+                    <p>Modern ultrasound, X-ray, and CT scan facilities with expert radiologists</p>
+                    <div class="service-list">
+                        <small>✓ Ultrasound Imaging</small>
+                        <small>✓ X-Ray Services</small>
+                        <small>✓ CT Scans</small>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">❤️</div>
+                    <h3>Cardiac Testing</h3>
+                    <p>ECG and comprehensive cardiac assessment with experienced cardiologists</p>
+                    <div class="service-list">
+                        <small>✓ ECG / EKG</small>
+                        <small>✓ Stress Testing</small>
+                        <small>✓ Echocardiogram</small>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💉</div>
+                    <h3>Vaccination Programs</h3>
+                    <p>Complete immunization services with professional vaccine administration</p>
+                    <div class="service-list">
+                        <small>✓ Routine Vaccinations</small>
+                        <small>✓ Travel Vaccines</small>
+                        <small>✓ Corporate Programs</small>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👨‍⚕️</div>
+                    <h3>Expert Consultation</h3>
+                    <p>Professional medical consultations with experienced healthcare professionals</p>
+                    <div class="service-list">
+                        <small>✓ Telemedicine</small>
+                        <small>✓ Lab Consultations</small>
+                        <small>✓ Health Guidance</small>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔬</div>
+                    <h3>Allergy Testing</h3>
+                    <p>Comprehensive allergy screening and immunology testing</p>
+                    <div class="service-list">
+                        <small>✓ Skin Prick Tests</small>
+                        <small>✓ Blood Allergy Tests</small>
+                        <small>✓ Immunoglobulin Tests</small>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🧬</div>
+                    <h3>Genetic Testing</h3>
+                    <p>Advanced genetic screening and hereditary disease risk assessment</p>
+                    <div class="service-list">
+                        <small>✓ Carrier Screening</small>
+                        <small>✓ Ancestry DNA</small>
+                        <small>✓ Cancer Risk Panel</small>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🧪</div>
+                    <h3>Hormone Testing</h3>
+                    <p>Comprehensive hormonal analysis and endocrine function assessment</p>
+                    <div class="service-list">
+                        <small>✓ Thyroid Tests</small>
+                        <small>✓ Reproductive Hormones</small>
+                        <small>✓ Stress Hormones</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Services Section -->
+    <section class="services-details">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Test Packages</h2>
+                <p>Choose from our comprehensive health check packages</p>
+            </div>
+
+            <div class="packages-grid">
+                <div class="package-card">
+                    <h3>Basic Health Check</h3>
+                    <div class="package-price">₹1,299</div>
+                    <ul class="package-features">
+                        <li>✓ Complete Blood Count</li>
+                        <li>✓ Blood Glucose</li>
+                        <li>✓ Kidney Function</li>
+                        <li>✓ Liver Function</li>
+                        <li>✗ Lipid Profile</li>
+                        <li>✗ Thyroid Profile</li>
+                    </ul>
+                    <a href="404.html" class="btn-package">Book Package</a>
+                </div>
+                <div class="package-card featured">
+                    <div class="badge">POPULAR</div>
+                    <h3>Comprehensive Health Check</h3>
+                    <div class="package-price">₹2,999</div>
+                    <ul class="package-features">
+                        <li>✓ Complete Blood Count</li>
+                        <li>✓ Lipid Profile</li>
+                        <li>✓ Thyroid Profile</li>
+                        <li>✓ Kidney & Liver Function</li>
+                        <li>✓ Glucose Tolerance</li>
+                        <li>✓ Vitamin D Level</li>
+                    </ul>
+                    <a href="404.html" class="btn-package featured">Book Package</a>
+                </div>
+                <div class="package-card">
+                    <h3>Senior Citizen Package</h3>
+                    <div class="package-price">₹3,499</div>
+                    <ul class="package-features">
+                        <li>✓ All Comprehensive Tests</li>
+                        <li>✓ Cardiac Profile</li>
+                        <li>✓ Bone Health Tests</li>
+                        <li>✓ Cancer Markers</li>
+                        <li>✓ ECG</li>
+                        <li>✓ Expert Consultation</li>
+                    </ul>
+                    <a href="404.html" class="btn-package">Book Package</a>
+                </div>
+                <div class="package-card">
+                    <h3>Pre-Marriage Screening</h3>
+                    <div class="package-price">₹2,799</div>
+                    <ul class="package-features">
+                        <li>✓ Genetic Screening</li>
+                        <li>✓ Infectious Disease Tests</li>
+                        <li>✓ Complete Blood Count</li>
+                        <li>✓ Thyroid Function</li>
+                        <li>✓ Kidney & Liver Tests</li>
+                        <li>✓ Report Consultation</li>
+                    </ul>
+                    <a href="404.html" class="btn-package">Book Package</a>
+                </div>
+                <div class="package-card">
+                    <h3>Women's Health Check</h3>
+                    <div class="package-price">₹2,699</div>
+                    <ul class="package-features">
+                        <li>✓ Comprehensive Tests</li>
+                        <li>✓ Hormonal Profile</li>
+                        <li>✓ Breast Cancer Markers</li>
+                        <li>✓ Cervical Cancer Screening</li>
+                        <li>✓ Bone Health Tests</li>
+                        <li>✓ Women's Health Consultation</li>
+                    </ul>
+                    <a href="404.html" class="btn-package">Book Package</a>
+                </div>
+                <div class="package-card">
+                    <h3>Men's Health Check</h3>
+                    <div class="package-price">₹2,599</div>
+                    <ul class="package-features">
+                        <li>✓ Comprehensive Tests</li>
+                        <li>✓ Prostate Health Markers</li>
+                        <li>✓ Cardiac Profile</li>
+                        <li>✓ Testosterone Level</li>
+                        <li>✓ Fertility Testing</li>
+                        <li>✓ Men's Health Consultation</li>
+                    </ul>
+                    <a href="404.html" class="btn-package">Book Package</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Section -->
+    <section class="why-choose">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose Our Services?</h2>
+                <p>What makes our services stand out</p>
+            </div>
+
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-number">01</div>
+                    <h3>Certified Quality</h3>
+                    <p>ISO 9001 and CAP certified for highest quality standards</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-number">02</div>
+                    <h3>Quick Results</h3>
+                    <p>Fast turnaround times without compromising accuracy</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-number">03</div>
+                    <h3>Expert Team</h3>
+                    <p>Highly trained pathologists and technicians</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-number">04</div>
+                    <h3>Latest Technology</h3>
+                    <p>Advanced diagnostic equipment and automated systems</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-number">05</div>
+                    <h3>Patient Focused</h3>
+                    <p>Compassionate care throughout your diagnostic journey</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-number">06</div>
+                    <h3>Home Collection</h3>
+                    <p>Convenient sample collection from your home</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    
+<footer class="footer">
+
+    <div class="container">
+
+        <!-- FONT AWESOME -->
+        <link rel="stylesheet"
+              href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+        <!-- FOOTER GRID -->
+        <div class="footer-grid">
+
+            <!-- BRAND -->
+            <div class="footer-section footer-brand">
+
+                <a href="index.html" class="footer-logo-link">
+
+                    <div class="footer-logo">
+
+                        <img src="logo.png"
+                             alt="LabCare Logo"
+                             class="footer-logo-img">
+
+                        <h4>LabCare</h4>
+
+                    </div>
+
+                </a>
+
+                <p>
+                    Delivering excellence in laboratory diagnostics
+                    with innovation, precision, and trusted healthcare solutions.
+                </p>
+
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div class="footer-section">
+
+                <h4>Quick Links</h4>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+            </div>
+
+            <!-- SERVICES -->
+            <div class="footer-section">
+
+                <h4>Services</h4>
+
+                <ul>
+                    <li><a href="services.html">Advanced Diagnostics</a></li>
+                    <li><a href="services.html">Blood Analysis</a></li>
+                    <li><a href="services.html">Imaging Services</a></li>
+                    <li><a href="services.html">Consultations</a></li>
+                </ul>
+
+            </div>
+
+            <!-- LEGAL -->
+            <div class="footer-section">
+
+                <h4>Legal</h4>
+
+                <ul>
+                    <li><a href="404.html">Privacy Policy</a></li>
+                    <li><a href="404.html">Terms & Conditions</a></li>
+                    <li><a href="404.html">Disclaimer</a></li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- SOCIAL ICONS -->
+        <div class="social-icons-section">
+
+            <div class="social-icons">
+
+                <a href="404.html"
+                   class="social-icon"
+                   aria-label="Facebook">
+
+                    <i class="fa-brands fa-facebook-f"></i>
+
+                </a>
+
+                <a href="404.html"
+                   class="social-icon"
+                   aria-label="LinkedIn">
+
+                    <i class="fa-brands fa-linkedin-in"></i>
+
+                </a>
+
+                <a href="404.html"
+                   class="social-icon"
+                   aria-label="Instagram">
+
+                    <i class="fa-brands fa-instagram"></i>
+
+                </a>
+
+                <a href="404.html"
+                   class="social-icon"
+                   aria-label="Twitter">
+
+                    <i class="fa-brands fa-x-twitter"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 LabCare Laboratory.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+</body>
+
+</html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - LabCare</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-content">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="LabCare Logo" class="logo-img">
+                <span class="logo-text"></span>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <a href="login.html" class="btn-login">Login</a>
+                <button class="hamburger-menu" id="hamburgerMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu with Backdrop -->
+    <div class="mobile-menu-backdrop" id="mobileMenuBackdrop"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="close-menu" id="closeMenu">✕</button>
+        <ul class="mobile-menu-list">
+            <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+            <li><a href="services.html" class="mobile-nav-link">Services</a></li>
+            <li><a href="about.html" class="mobile-nav-link">About Us</a></li>
+            <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+            <li><a href="login.html" class="mobile-nav-link">Login</a></li>
+        </ul>
+    </div>
+
+    <!-- Page Header -->
+    
+    <!-- Contact Section -->
+    <section class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <p>Contact us for your laboratory needs</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-box">
+                        <h4>📍 Main Office</h4>
+                        <p>123 Medical Plaza, Healthcare City<br>State 12345, Country</p>
+                    </div>
+                    <div class="contact-box">
+                        <h4>📞 Call Us</h4>
+                        <p>Main: +1 (555) 123-4567<br>Support: +1 (555) 987-6543<br>Emergency: +1 (555) 000-9999</p>
+                    </div>
+                    <div class="contact-box">
+                        <h4>✉️ Email Us</h4>
+                        <p>Info: info@labcare.com<br>Support: support@labcare.com<br>Appointments: book@labcare.com</p>
+                    </div>
+                    <div class="contact-box">
+                        <h4>🕐 Working Hours</h4>
+                        <p>Mon-Fri: 6:00 AM - 8:00 PM<br>Sat-Sun: 7:00 AM - 5:00 PM<br>Holidays: 9:00 AM - 2:00 PM</p>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="contactName">Full Name *</label>
+                        <input type="text" id="contactName" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactEmail">Email Address *</label>
+                        <input type="email" id="contactEmail" placeholder="your.email@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactPhone">Phone Number</label>
+                        <input type="tel" id="contactPhone" placeholder="+1 (555) 000-0000">
+                    </div>
+                    <div class="form-group">
+                        <label for="contactSubject">Subject *</label>
+                        <select id="contactSubject" required>
+                            <option value="">-- Select a subject --</option>
+                            <option value="appointment">Book an Appointment</option>
+                            <option value="test-inquiry">Test Inquiry</option>
+                            <option value="report">Report Request</option>
+                            <option value="billing">Billing Question</option>
+                            <option value="feedback">Feedback</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMessage">Message *</label>
+                        <textarea id="contactMessage" placeholder="Please describe your query in detail..." rows="5" required></textarea>
+                    </div>
+                    <div class="form-group checkbox">
+                        <input type="checkbox" id="contactAgree" required>
+                        <label for="contactAgree">I agree to the privacy policy and terms of service</label>
+                    </div>
+                    <button type="submit" class="btn-primary">Send Message</button>
+                    <span class="form-message" id="contactMessage"></span>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Find answers to common questions about our services</p>
+            </div>
+
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">How can I book an appointment?</div>
+                    <div class="faq-answer">You can book an appointment through our website, mobile app, or by calling our support team. We offer both online and walk-in appointments.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">What is the turnaround time for test results?</div>
+                    <div class="faq-answer">Most routine tests are completed within 24-48 hours. Specialized tests may take 3-5 business days. You can track your results online.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Do you offer home sample collection?</div>
+                    <div class="faq-answer">Yes, we provide free home sample collection for all test packages. Simply select this option while booking your appointment.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Are your technicians trained and certified?</div>
+                    <div class="faq-answer">All our technicians are certified and trained professionals with years of experience in laboratory diagnostics and patient care.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">What payment methods do you accept?</div>
+                    <div class="faq-answer">We accept cash, credit cards, debit cards, online transfers, and digital wallets. All transactions are secure and encrypted.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Can I get a report consultation with a doctor?</div>
+                    <div class="faq-answer">Yes, we offer consultation services with our medical experts to explain your test results and provide health recommendations.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    
+<footer class="footer">
+
+    <div class="container">
+
+        <!-- FONT AWESOME -->
+        <link rel="stylesheet"
+              href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+        <!-- FOOTER GRID -->
+        <div class="footer-grid">
+
+            <!-- BRAND -->
+            <div class="footer-section footer-brand">
+
+                <a href="index.html" class="footer-logo-link">
+
+                    <div class="footer-logo">
+
+                        <img src="logo.png"
+                             alt="LabCare Logo"
+                             class="footer-logo-img">
+
+                        <h4>LabCare</h4>
+
+                    </div>
+
+                </a>
+
+                <p>
+                    Delivering excellence in laboratory diagnostics
+                    with innovation, precision, and trusted healthcare solutions.
+                </p>
+
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div class="footer-section">
+
+                <h4>Quick Links</h4>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+            </div>
+
+            <!-- SERVICES -->
+            <div class="footer-section">
+
+                <h4>Services</h4>
+
+                <ul>
+                    <li><a href="services.html">Advanced Diagnostics</a></li>
+                    <li><a href="services.html">Blood Analysis</a></li>
+                    <li><a href="services.html">Imaging Services</a></li>
+                    <li><a href="services.html">Consultations</a></li>
+                </ul>
+
+            </div>
+
+            <!-- LEGAL -->
+            <div class="footer-section">
+
+                <h4>Legal</h4>
+
+                <ul>
+                    <li><a href="404.html">Privacy Policy</a></li>
+                    <li><a href="404.html">Terms & Conditions</a></li>
+                    <li><a href="404.html">Disclaimer</a></li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- SOCIAL ICONS -->
+        <div class="social-icons-section">
+
+            <div class="social-icons">
+
+                <a href="404.html"
+                   class="social-icon"
+                   aria-label="Facebook">
+
+                    <i class="fa-brands fa-facebook-f"></i>
+
+                </a>
+
+                <a href="404.html"
+                   class="social-icon"
+                   aria-label="LinkedIn">
+
+                    <i class="fa-brands fa-linkedin-in"></i>
+
+                </a>
+
+                <a href="404.html"
+                   class="social-icon"
+                   aria-label="Instagram">
+
+                    <i class="fa-brands fa-instagram"></i>
+
+                </a>
+
+                <a href="404.html"
+                   class="social-icon"
+                   aria-label="Twitter">
+
+                    <i class="fa-brands fa-x-twitter"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 LabCare Laboratory.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

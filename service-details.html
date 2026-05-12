@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LabCare - Lab Service Details</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="auth.css">
+    <link rel="stylesheet" href="service-details.css">
+</head>
+<body class="service-details-page">
+    <!-- Navigation -->
+    <nav class="dashboard-navbar">
+        <div class="navbar-content">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="LabCare Logo" class="logo-img">
+                <span class="logo-text">LabCare</span>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="dashboard.html" class="nav-link">← Back to Dashboard</a></li>
+            </ul>
+
+            <div class="user-menu">
+                <button class="user-btn" id="userMenuBtn">
+                    <span class="user-avatar" id="userAvatar">U</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Service Header -->
+    <div class="service-header">
+        <div class="container">
+            <a href="dashboard.html" class="breadcrumb">Dashboard / <span id="serviceName">Service</span></a>
+            <div class="service-hero">
+                <div class="service-icon-large" id="serviceIcon">🔬</div>
+                <div class="service-info">
+                    <h1 id="serviceTitle">Loading...</h1>
+                    <p id="serviceDescription"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container service-container">
+        <div class="service-grid">
+            <!-- Left Column -->
+            <div class="service-main">
+                <!-- About Section -->
+                <section class="service-section">
+                    <h2>About This Service</h2>
+                    <p id="serviceAbout"></p>
+                </section>
+
+                <!-- Tests Offered -->
+                <section class="service-section">
+                    <h2>Tests Offered</h2>
+                    <div class="tests-grid" id="testsGrid">
+                        <!-- Populated by JavaScript -->
+                    </div>
+                </section>
+
+                <!-- Benefits Section -->
+                <section class="service-section">
+                    <h2>Why Choose This Service?</h2>
+                    <ul class="benefits-list" id="benefitsList">
+                        <!-- Populated by JavaScript -->
+                    </ul>
+                </section>
+
+                <!-- FAQ Section -->
+                <section class="service-section">
+                    <h2>Frequently Asked Questions</h2>
+                    <div class="faq-list" id="faqList">
+                        <!-- Populated by JavaScript -->
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right Sidebar -->
+            <aside class="service-sidebar">
+                <!-- Service Stats -->
+                <div class="sidebar-card">
+                    <h3>Service Stats</h3>
+                    <div class="stat-item">
+                        <span class="stat-label">Average Cost</span>
+                        <span class="stat-value" id="costValue">$--</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Processing Time</span>
+                        <span class="stat-value" id="processingTime">24-48 hrs</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Availability</span>
+                        <span class="stat-value">24/7</span>
+                    </div>
+                </div>
+
+                <!-- CTA Button -->
+                <button class="btn-primary book-test-btn" style="width: 100%; margin-top: 1rem;">
+                    Book This Test
+                </button>
+
+                <!-- Contact Info -->
+                <div class="sidebar-card">
+                    <h3>Need Help?</h3>
+                    <p>Our support team is available 24/7</p>
+                    <a href="tel:+1234567890" class="contact-link">📞 Call: +1 (555) 123-4567</a>
+                    <a href="mailto:support@labcare.com" class="contact-link">📧 Email: support@labcare.com</a>
+                </div>
+
+                <!-- Related Services -->
+                <div class="sidebar-card">
+                    <h3>Related Services</h3>
+                    <ul class="related-services" id="relatedServices">
+                        <!-- Populated by JavaScript -->
+                    </ul>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <!-- Image Slider Section (Fixed from previous issue) -->
+    <section class="slider-section">
+        <div class="container">
+            <h2>Service Gallery</h2>
+            <div class="image-slider">
+                <div class="slider-container">
+                    <div class="slider-track" id="sliderTrack">
+                        <div class="slider-slide">
+                            <img src="lab-1.jpg" alt="Lab facility 1">
+                        </div>
+                        <div class="slider-slide">
+                            <img src="lab-2.jpg" alt="Lab facility 2">
+                        </div>
+                        <div class="slider-slide">
+                            <img src="lab-3.jpg" alt="Lab facility 3">
+                        </div>
+                    </div>
+                </div>
+                <button class="slider-btn prev" id="sliderPrev">❮</button>
+                <button class="slider-btn next" id="sliderNext">❯</button>
+                <div class="slider-dots" id="sliderDots"></div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-auth.js"></script>
+    <script src="auth.js"></script>
+    <script src="service-details.js"></script>
+</body>
+</html>

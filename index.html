@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=5">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="LabCare">
+    <meta name="theme-color" content="#0f1923">
+    <meta name="description" content="LabCare - Advanced Laboratory Solutions">
+    <title>LabCare - Advanced Laboratory Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+    <div class="navbar-content">
+
+        <!-- LOGO -->
+        <a href="index.html" class="logo">
+            <img src="logo.png" alt="LabCare Logo" class="logo-img">
+    
+        </a>
+
+        <!-- MENU -->
+        <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="services.html" class="nav-link">Services</a></li>
+            <li><a href="about.html" class="nav-link">About Us</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+
+        <!-- RIGHT SIDE -->
+        <div class="nav-right">
+            <a href="login.html" class="btn-login">Login</a>
+
+            <button class="hamburger-menu" id="hamburgerMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+    </div>
+
+    </nav>
+
+    <!-- Mobile Menu with Backdrop -->
+    <div class="mobile-menu-backdrop" id="mobileMenuBackdrop"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="close-menu" id="closeMenu">✕</button>
+        <ul class="mobile-menu-list">
+            <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+            <li><a href="services.html" class="mobile-nav-link">Services</a></li>
+            <li><a href="about.html" class="mobile-nav-link">About Us</a></li>
+            <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+            <li><a href="login.html" class="mobile-nav-link">Login</a></li>
+        </ul>
+    </div>
+
+
+    <!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="hero-slider">
+
+        <!-- =========================
+             SLIDE 1
+        ========================== -->
+        <div class="slide active">
+            <img src="istockphoto-2077222742-612x612_11zon.webp" alt="Advanced Laboratory">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <span class="hero-badge">
+                    <i class="fas fa-flask"></i>
+                    Advanced Laboratory Solutions
+                </span>
+
+                <h1>
+                    Smart <span>Laboratory Testing</span><br>
+                    For Better Healthcare
+                </h1>
+
+                <p class="hero-desc">
+                    Experience world-class diagnostic services with advanced
+                    laboratory equipment, fast reporting, and highly trusted
+                    medical specialists dedicated to your health and wellness.
+                </p>
+
+                <!-- Buttons -->
+                <div class="hero-buttons">
+                    <a href="404.html" class="btn-primary">
+                        <i class="fas fa-calendar-check"></i>
+                        Book Test Now
+                    </a>
+
+                    <a href="contact.html" class="btn-secondary">
+                        <i class="fas fa-phone-alt"></i>
+                        Contact Us
+                    </a>
+                </div>
+
+                <!-- Features -->
+                <div class="hero-features">
+
+                    <div class="feature-item">
+                        <i class="fas fa-microscope"></i>
+                        <span>Modern Equipment</span>
+                    </div>
+
+                    <div class="feature-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Fast Reports</span>
+                    </div>
+
+                    <div class="feature-item">
+                        <i class="fas fa-shield-heart"></i>
+                        <span>Trusted Diagnostics</span>
+                    </div>
+
+                </div>
+
+                <!-- Stats -->
+                <div class="hero-stats">
+
+                    <div class="stat-box">
+                        <h3>25K+</h3>
+                        <p>Tests Completed</p>
+                    </div>
+
+                    <div class="stat-box">
+                        <h3>99%</h3>
+                        <p>Accuracy Rate</p>
+                    </div>
+
+                    <div class="stat-box">
+                        <h3>24/7</h3>
+                        <p>Emergency Support</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+        <!-- =========================
+             SLIDE 2
+        ========================== -->
+        <div class="slide">
+            <img src="80f8eb8c-a7a3-411b-8c10-565c8f74db89.webp" alt="Blood Testing">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <span class="hero-badge">
+                    <i class="fas fa-vial"></i>
+                    Blood & Diagnostic Testing
+                </span>
+
+                <h1>
+                    Accurate Reports<br>
+                    <span>You Can Trust</span>
+                </h1>
+
+                <p class="hero-desc">
+                    Get reliable blood testing and complete diagnostic analysis
+                    with cutting-edge technology, professional experts, and
+                    secure digital reporting systems.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="404.html" class="btn-primary">
+                        <i class="fas fa-file-medical"></i>
+                        View Services
+                    </a>
+
+                    <a href="contact.html" class="btn-secondary">
+                        <i class="fas fa-user-md"></i>
+                        Free Consultation
+                    </a>
+
+                </div>
+
+                <!-- Features -->
+                <div class="hero-features">
+
+                    <div class="feature-item">
+                        <i class="fas fa-heartbeat"></i>
+                        <span>Health Screening</span>
+                    </div>
+
+                    <div class="feature-item">
+                        <i class="fas fa-dna"></i>
+                        <span>DNA Analysis</span>
+                    </div>
+
+                    <div class="feature-item">
+                        <i class="fas fa-notes-medical"></i>
+                        <span>Digital Reports</span>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+        <!-- =========================
+             SLIDE 3
+        ========================== -->
+        <div class="slide">
+            <img src="istockphoto-2260970177-612x612.webp" alt="Medical Experts">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <span class="hero-badge">
+                    <i class="fas fa-user-doctor"></i>
+                    Professional Medical Experts
+                </span>
+
+                <h1>
+                    Trusted <span>Healthcare Experts</span><br>
+                    For Every Patient
+                </h1>
+
+                <p class="hero-desc">
+                    Our certified laboratory specialists and healthcare
+                    professionals deliver precise diagnostics, expert care,
+                    and personalized medical support for every patient.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="contact.html" class="btn-primary">
+                        <i class="fas fa-headset"></i>
+                        Contact Team
+                    </a>
+
+                    <a href="404.html" class="btn-secondary">
+                        <i class="fas fa-building"></i>
+                        Explore Laboratory
+                    </a>
+
+                </div>
+
+                <!-- Features -->
+                <div class="hero-features">
+
+                    <div class="feature-item">
+                        <i class="fas fa-user-nurse"></i>
+                        <span>Certified Staff</span>
+                    </div>
+
+                    <div class="feature-item">
+                        <i class="fas fa-stethoscope"></i>
+                        <span>Expert Consultation</span>
+                    </div>
+
+                    <div class="feature-item">
+                        <i class="fas fa-hospital"></i>
+                        <span>Advanced Care</span>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        
+
+    </div>
+</section>
+   
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">✓</div>
+                    <h3>Proven Excellence</h3>
+                    <p>With a portfolio of successful diagnostics and satisfied patients across 50+ locations nationwide
+                    </p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">⚙</div>
+                    <h3>Tailored Solutions</h3>
+                    <p>Our services are customized to meet your specific laboratory and diagnostic requirements
+                        precisely</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">⭐</div>
+                    <h3>24/7 Support</h3>
+                    <p>Expert support team available round the clock to assist with any test inquiries or concerns</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Why Choose Section -->
+    <section class="why-choose">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose LabCare?</h2>
+                <p>What makes us your ideal laboratory partner</p>
+            </div>
+
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-number">01</div>
+                    <h3>Certified Quality</h3>
+                    <p>ISO 9001 and CAP certified for highest quality standards</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-number">02</div>
+                    <h3>Quick Results</h3>
+                    <p>Fast turnaround times without compromising accuracy</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-number">03</div>
+                    <h3>Expert Team</h3>
+                    <p>Highly trained pathologists and technicians</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-number">04</div>
+                    <h3>Latest Technology</h3>
+                    <p>Advanced diagnostic equipment and automated systems</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-number">05</div>
+                    <h3>Patient Focused</h3>
+                    <p>Compassionate care throughout your diagnostic journey</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-number">06</div>
+                    <h3>Home Collection</h3>
+                    <p>Convenient sample collection from your home</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Track Record</h2>
+                <p>Numbers that speak to our commitment</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3 class="stat-number">50+</h3>
+                    <p>Laboratory Locations</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number">1M+</h3>
+                    <p>Tests Conducted</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number">99.9%</h3>
+                    <p>Accuracy Rate</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number">10M+</h3>
+                    <p>Patients Served</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>How It Works</h2>
+                <p>Simple steps to get your test results</p>
+            </div>
+            <div class="process-grid">
+                <div class="process-card">
+                    <div class="process-number">1</div>
+                    <h3>Book Your Test</h3>
+                    <p>Choose your test package and book an appointment through our online portal or call our hotline</p>
+                </div>
+                <div class="process-card">
+                    <div class="process-number">2</div>
+                    <h3>Sample Collection</h3>
+                    <p>Visit our nearest center or request home collection for convenient sample gathering</p>
+                </div>
+                <div class="process-card">
+                    <div class="process-number">3</div>
+                    <h3>Analysis</h3>
+                    <p>Our expert technicians process your samples using state-of-the-art laboratory equipment</p>
+                </div>
+                <div class="process-card">
+                    <div class="process-number">4</div>
+                    <h3>Get Results</h3>
+                    <p>Receive your detailed reports online or via SMS with expert interpretation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Patients Say</h2>
+                <p>Real experiences from our valued clients</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"LabCare provided the most accurate and reliable test results. The staff was extremely professional and the process was hassle-free. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RJ</div>
+                        <div>
+                            <h4>Rajesh Joshi</h4>
+                            <span>Patient</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Excellent service with quick turnaround time. The home collection facility was very convenient for my elderly parents. Great experience!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">PS</div>
+                        <div>
+                            <h4>Priya Singh</h4>
+                            <span>Patient</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"The medical team's expertise and attention to detail is commendable. My doctor appreciated the comprehensive reports provided by LabCare."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AM</div>
+                        <div>
+                            <h4>Arun Mehta</h4>
+                            <span>Healthcare Professional</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers Section -->
+    <section class="offers-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Special Offers</h2>
+                <p>Exclusive packages and discounts for you</p>
+            </div>
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <div class="offer-badge">Popular</div>
+                    <h3>Annual Checkup Package</h3>
+                    <p class="offer-price">₹2,999</p>
+                    <ul class="offer-features">
+                        <li>Complete Blood Count</li>
+                        <li>Liver Function Test</li>
+                        <li>Kidney Function Test</li>
+                        <li>Thyroid Profile</li>
+                        <li>Lipid Profile</li>
+                    </ul>
+                    <a href="404.html" class="btn-offer">Book Now</a>
+                </div>
+                <div class="offer-card featured">
+                    <div class="offer-badge featured-badge">Best Deal</div>
+                    <h3>Executive Health Screening</h3>
+                    <p class="offer-price">₹4,999</p>
+                    <ul class="offer-features">
+                        <li>Advanced Blood Tests</li>
+                        <li>ECG</li>
+                        <li>Ultrasound Abdomen</li>
+                        <li>Chest X-Ray</li>
+                        <li>Cardiac Risk Assessment</li>
+                        <li>Consultation with Doctor</li>
+                    </ul>
+                    <a href="404.html" class="btn-offer featured">Book Now</a>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-badge">New</div>
+                    <h3>Wellness Plus Package</h3>
+                    <p class="offer-price">₹1,999</p>
+                    <ul class="offer-features">
+                        <li>Basic Blood Tests</li>
+                        <li>Blood Pressure Check</li>
+                        <li>BMI Calculation</li>
+                        <li>Health Report</li>
+                        <li>Nutritional Advice</li>
+                    </ul>
+                    <a href="404.html" class="btn-offer">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Preview Section -->
+    <section class="blog-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Latest Health Tips</h2>
+                <p>Stay informed with our expert health articles</p>
+            </div>
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <div class="blog-image" style="background: linear-gradient(135deg, rgba(212, 255, 0, 0.2), rgba(0, 217, 255, 0.1));">
+                        📋
+                    </div>
+                    <h3>Understanding Blood Test Results</h3>
+                    <p>Learn how to interpret your blood test reports and what the different parameters mean for your health.</p>
+                    <div class="blog-meta">
+                        <span class="blog-date">May 1, 2026</span>
+                        <a href="404.html" class="read-more">Read More →</a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-image" style="background: linear-gradient(135deg, rgba(212, 255, 0, 0.2), rgba(0, 217, 255, 0.1));">
+                        💪
+                    </div>
+                    <h3>Preventive Health Screening</h3>
+                    <p>Discover why regular health screenings are essential for early disease detection and maintaining wellness.</p>
+                    <div class="blog-meta">
+                        <span class="blog-date">April 28, 2026</span>
+                        <a href="404.html" class="read-more">Read More →</a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-image" style="background: linear-gradient(135deg, rgba(212, 255, 0, 0.2), rgba(0, 217, 255, 0.1));">
+                        🔬
+                    </div>
+                    <h3>Latest Diagnostic Technologies</h3>
+                    <p>Explore cutting-edge laboratory techniques that enable faster and more accurate disease diagnosis.</p>
+                    <div class="blog-meta">
+                        <span class="blog-date">April 25, 2026</span>
+                        <a href="404.html" class="read-more">Read More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Take Charge of Your Health?</h2>
+                <p>Book your diagnostic test today and join thousands of satisfied patients</p>
+                <div class="cta-buttons">
+                    <a href="404.html" class="btn-cta primary">Book Test Now</a>
+                    <a href="404.html" class="btn-cta secondary">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- ======================================
+     MODERN PREMIUM FOOTER
+====================================== -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <!-- FONT AWESOME -->
+        <link rel="stylesheet"
+              href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+        <!-- FOOTER GRID -->
+        <div class="footer-grid">
+
+            <!-- BRAND -->
+            <div class="footer-section footer-brand">
+
+                <a href="index.html" class="footer-logo-link">
+
+                    <div class="footer-logo">
+
+                        <img src="logo.png"
+                             alt="LabCare Logo"
+                             class="footer-logo-img">
+
+                        <h4>LabCare</h4>
+
+                    </div>
+
+                </a>
+
+                <p>
+                    Delivering excellence in laboratory diagnostics
+                    with innovation, precision, and trusted healthcare solutions.
+                </p>
+
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div class="footer-section">
+
+                <h4>Quick Links</h4>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+            </div>
+
+            <!-- SERVICES -->
+            <div class="footer-section">
+
+                <h4>Services</h4>
+
+                <ul>
+                    <li><a href="services.html">Advanced Diagnostics</a></li>
+                    <li><a href="services.html">Blood Analysis</a></li>
+                    <li><a href="services.html">Imaging Services</a></li>
+                    <li><a href="services.html">Consultations</a></li>
+                </ul>
+
+            </div>
+
+            <!-- LEGAL -->
+            <div class="footer-section">
+
+                <h4>Legal</h4>
+
+                <ul>
+                    <li><a href="404.html">Privacy Policy</a></li>
+                    <li><a href="404.html">Terms & Conditions</a></li>
+                    <li><a href="404.html">Disclaimer</a></li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- SOCIAL ICONS -->
+        <div class="social-icons-section">
+
+            <div class="social-icons">
+
+                <a href="404.html"
+                   class="social-icon"
+                   aria-label="Facebook">
+
+                    <i class="fa-brands fa-facebook-f"></i>
+
+                </a>
+
+                <a href="404.html"
+                   class="social-icon"
+                   aria-label="LinkedIn">
+
+                    <i class="fa-brands fa-linkedin-in"></i>
+
+                </a>
+
+                <a href="404.html"
+                   class="social-icon"
+                   aria-label="Instagram">
+
+                    <i class="fa-brands fa-instagram"></i>
+
+                </a>
+
+                <a href="404.html"
+                   class="social-icon"
+                   aria-label="Twitter">
+
+                    <i class="fa-brands fa-x-twitter"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 LabCare Laboratory.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+</body>
+
+</html>
